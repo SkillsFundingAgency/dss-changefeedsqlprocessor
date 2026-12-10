@@ -125,7 +125,7 @@ namespace NCS.DSS.ChangeFeedSqlProcessor.Service.Tests
 
             //Assert
             Assert.That(result, Is.True);
-            _logger.Verify(x => x.Log(LogLevel.Information, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
+            _logger.Verify(x => x.Log(LogLevel.Trace, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
             _sqlDbProvider.Verify(sp => sp.UpsertResource(documentMessage, commandText, parameterName), Times.Once);
         }
 
@@ -148,7 +148,7 @@ namespace NCS.DSS.ChangeFeedSqlProcessor.Service.Tests
 
             //Assert
             Assert.That(result, Is.True);
-            _logger.Verify(x => x.Log(LogLevel.Information, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
+            _logger.Verify(x => x.Log(LogLevel.Trace, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
             _sqlDbProvider.Verify(sp => sp.UpsertResource(documentMessage, commandText, parameterName), Times.Once);
         }
 
@@ -171,7 +171,7 @@ namespace NCS.DSS.ChangeFeedSqlProcessor.Service.Tests
 
             //Assert
             Assert.That(result, Is.True);
-            _logger.Verify(x => x.Log(LogLevel.Information, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
+            _logger.Verify(x => x.Log(LogLevel.Trace, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
             _sqlDbProvider.Verify(sp => sp.UpsertResource(documentMessage, commandText, parameterName), Times.Once);
         }
 
@@ -194,7 +194,7 @@ namespace NCS.DSS.ChangeFeedSqlProcessor.Service.Tests
 
             //Assert
             Assert.That(result, Is.True);
-            _logger.Verify(x => x.Log(LogLevel.Information, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
+            _logger.Verify(x => x.Log(LogLevel.Trace, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
             _sqlDbProvider.Verify(sp => sp.UpsertResource(documentMessage, commandText, parameterName), Times.Once);
         }
 
@@ -217,7 +217,7 @@ namespace NCS.DSS.ChangeFeedSqlProcessor.Service.Tests
 
             //Assert
             Assert.That(result, Is.True);
-            _logger.Verify(x => x.Log(LogLevel.Information, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
+            _logger.Verify(x => x.Log(LogLevel.Trace, It.IsAny<EventId>(), It.Is<It.IsAnyType>((x, _) => LogMessageMatcher(x, logMessage)), It.IsAny<Exception>(), It.IsAny<Func<It.IsAnyType, Exception?, string>>()), Times.Once);
             _sqlDbProvider.Verify(sp => sp.UpsertResource(documentMessage, commandText, parameterName), Times.Once);
         }
 
