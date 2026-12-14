@@ -36,6 +36,12 @@ namespace NCS.DSS.ChangeFeedSqlProcessor.Service
                 return false;
             }
 
+            if(documentJsonElement.TryGetProperty("ttl", out _))
+            {
+                _logger.LogWarning("{CorrelationId} document has ttl and will not be processed", CorrelationId);
+                return true;
+            }
+
             var messageModel = JsonSerializer.Deserialize<ChangeFeedMessageModel>(message);
 
             return await SendToStoredProc(messageModel, documentJsonElement.ToString());
